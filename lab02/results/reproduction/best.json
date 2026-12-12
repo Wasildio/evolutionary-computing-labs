@@ -1,0 +1,14 @@
+{
+  "config": "penalty_onepoint",
+  "seed": 42003,
+  "evaluations": 6000,
+  "best_value": 844,
+  "cost": 253,
+  "days": 58,
+  "mask": "111110110100100000110100101001101001",
+  "feasible_fraction": 0.35483333333333333,
+  "raw_feasible_fraction": 0.35483333333333333,
+  "seconds": 0.08192565900026239,
+  "gap_percent": 0.0,
+  "optimal": 1
+}
